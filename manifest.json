@@ -1,0 +1,73 @@
+{
+  "id": "tenko.panel.reminders",
+  "name": "Reminder layouts",
+  "version": "0.3.2",
+  "description": "Arrange the Reminders panel. Choose the order of the new reminder form, the test strip and the list, the form's fields and labels, what each reminder shows after its title, headings by status, day or link, and icon buttons. Tenko keeps every reminder and runs every action.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "reminders"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Reminder layouts",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "timeline",
+          "options": [
+            {
+              "value": "timeline",
+              "label": "Schedule"
+            },
+            {
+              "value": "queue",
+              "label": "Pending reminders first"
+            },
+            {
+              "value": "review",
+              "label": "Recent changes"
+            },
+            {
+              "value": "titles",
+              "label": "By title"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "reminders",
+      "description": "Open Reminders to review upcoming reminders or find the new reminder form.",
+      "keywords": [
+        "reminders",
+        "remind me",
+        "set reminder",
+        "reminder list",
+        "new reminder",
+        "upcoming reminders"
+      ],
+      "domains": [
+        "tasks",
+        "navigation"
+      ]
+    }
+  }
+}
