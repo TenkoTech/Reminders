@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.panel.reminders",
-  "tag": "v0.3.2",
+  "tag": "v0.3.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2236,
-      "sha256": "27da53879a28e75381c4791bb6be7b69e8aec2c7a59a735b3179764538c37912"
+      "sha256": "cb95cb962981f2e0a9eb54cc3eed150402488cbe6c98dc65f5338e9797965d38"
     },
     {
       "path": "manifest.json",
-      "bytes": 1850,
-      "sha256": "686facff448df3e8577b8beb716966f17f6e68fb9622f9a27933de6dedcd9760"
+      "bytes": 2050,
+      "sha256": "facb7c3e653ad30daaa0c98fa4685212626f36ea353c20e746b3eec61c5f7fac"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -61,14 +61,14 @@
   ],
   "assets": [
     {
-      "path": "0dd44427e732a2bdb80a1ca91ef2db9050272c1018baf532a824e8ccd20f7710.json",
-      "bytes": 31420,
-      "sha256": "0dd44427e732a2bdb80a1ca91ef2db9050272c1018baf532a824e8ccd20f7710"
+      "path": "5075ad29487cd4d0eb0b4a8f1ac667ca3b5cbaa617f065871551395cc99cdea8.json",
+      "bytes": 31655,
+      "sha256": "5075ad29487cd4d0eb0b4a8f1ac667ca3b5cbaa617f065871551395cc99cdea8"
     },
     {
-      "path": "tenko.panel.reminders-0.3.2.tar.gz",
-      "bytes": 59088,
-      "sha256": "a4ff419eae75919c4d12422b452518cdb823b0fa465f3afb44302303f2afd556"
+      "path": "tenko.panel.reminders-0.3.3.tar.gz",
+      "bytes": 59173,
+      "sha256": "6427ddda0769a1dfca58a982b804fc69cbbec03ac61f99c969f89f7cb95e59d7"
     }
   ]
 }
